@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Tamalkrishna Pawar</h1>
 
 <p align="center">
