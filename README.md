@@ -1,3 +1,5 @@
+
+
 # Hey there! 👋 I'm Tamalkrishna Pawar
 
 <h3 align="center">Aspiring Data Scientist | Data Analyst</h3>
@@ -89,6 +91,38 @@ I enjoy working with datasets, discovering patterns, performing exploratory data
 
 ---
 
+## Professional Experience
+
+### Founder · T.E. Lab
+<sub>Freelance | Jan 2020 – Present</sub>
+
+- Founded and manage a creative design studio delivering digital solutions for individuals and startups.
+- Create logos, posters, presentations, social media creatives, and visual branding.
+- Develop client-focused design solutions while managing creative projects independently.
+
+### Data Analytics & Business Intelligence Intern · Maincrafts Technology
+<sub>Nov 2026</sub>
+
+- Completed an internship focused on Data Analytics and Business Intelligence.
+- Gained practical exposure to Excel, SQL, Power BI, and Tableau.
+- Strengthened analytical thinking, data interpretation, and understanding of data-driven business decisions.
+
+### Data Analyst Intern · Oasis Infobyte
+<sub>Sep 2026 – Nov 2026</sub>
+
+- Worked on data cleaning, exploratory data analysis, and insight extraction using Python.
+- Applied analytical techniques to real-world datasets.
+- Developed projects involving Retail Sales Analysis, Fraud Detection, and Google Play Store Analysis.
+
+### AI Data Analyst Intern · InAmigos Foundation (IAF)
+<sub>Aug 2026 – Sep 2026</sub>
+
+- Worked on AI and data analytics tasks involving Python-based analysis.
+- Explored practical applications of AI in NGO and community-support contexts.
+- Researched and presented a multilingual community-support assistant concept focused on responsible AI adoption.
+
+---
+
 ## Featured Projects
 
 ### 01. Retail Sales Exploratory Data Analysis
@@ -97,8 +131,9 @@ I enjoy working with datasets, discovering patterns, performing exploratory data
 
 - Analyzed 4,310 retail sales records.
 - Explored customer demographics, product performance and sales trends.
-- Identified differences between revenue contribution and profit margins.
-- Developed data-driven inventory, pricing and customer-targeting recommendations.
+- Found Electronics generated higher revenue but had approximately 12% profit margin, compared with approximately 45% for Beauty.
+- Identified customers aged 26–45 as a core segment.
+- Developed inventory, pricing and customer-targeting recommendations.
 
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
@@ -108,9 +143,11 @@ I enjoy working with datasets, discovering patterns, performing exploratory data
 
 **Building machine learning models to identify fraudulent transactions.**
 
-- Addressed highly imbalanced transaction data.
-- Applied SMOTE to balance training data.
+- Addressed highly imbalanced transaction data, with fraud representing approximately 0.17% of transactions.
+- Applied SMOTE to balance training data while keeping the test set untouched.
 - Compared Logistic Regression and Random Forest.
+- Logistic Regression achieved 0.85 recall and 0.14 precision.
+- Random Forest achieved 0.90 precision and 0.77 recall.
 - Evaluated models using Precision, Recall, F1-score and ROC-AUC.
 
 `Python` `Pandas` `Scikit-learn` `SMOTE` `Machine Learning`
@@ -124,7 +161,9 @@ I enjoy working with datasets, discovering patterns, performing exploratory data
 - Analyzed app categories, ratings, pricing and estimated revenue.
 - Explored category saturation and application performance.
 - Performed sentiment analysis on user reviews.
-- Identified patterns in negative user feedback.
+- Identified FAMILY, GAME and TOOLS among the most saturated categories.
+- Found approximately 37% negative sentiment in GAME reviews.
+- Observed that approximately 93% of apps were free.
 
 `Python` `Pandas` `Matplotlib` `Seaborn` `Plotly` `TextBlob` `VADER`
 
@@ -196,3 +235,4 @@ I enjoy working with datasets, discovering patterns, performing exploratory data
 <p align="center">
   <sub>DATA · ANALYTICS · INNOVATION</sub>
 </p>
+
